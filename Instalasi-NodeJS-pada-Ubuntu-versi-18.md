@@ -5,7 +5,7 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 
 **Ekosistem sistem operasi**
 
-Laptop Lenovo ideapad110
+Laptop Lenovo ideapad 110, OS : DOS, Prosessor : AMD APU A9-9400 up to 3.2 Ghz, Memory : RAM 4GB DDR4
 
 
 **Langkah-langkah instalasi nodeJS**
