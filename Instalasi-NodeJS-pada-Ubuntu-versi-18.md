@@ -16,3 +16,4 @@ Laptop Lenovo ideapad110
 
 **Hasil instalasi nodeJS**
 
+![nodeJS2](https://user-images.githubusercontent.com/62321065/76929735-82551600-6917-11ea-86e6-c7220a80db75.png)
