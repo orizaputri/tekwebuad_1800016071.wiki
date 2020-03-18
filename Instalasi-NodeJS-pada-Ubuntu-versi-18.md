@@ -12,6 +12,7 @@ Laptop Lenovo ideapad110
 
 1. Mengunduh installer nodeJS untuk Windows 
 2. Setelah itu install nodeJS sesuai perintah
+3. Lalu untuk memastikan nodeJS sudah terinstall bisa menggunakan cmd, lalu tuliskan perintah node -v dan npm -v 
 
 
 **Hasil instalasi nodeJS**
