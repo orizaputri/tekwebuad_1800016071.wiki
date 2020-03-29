@@ -5,4 +5,5 @@
 
 4. Selanjutnya untuk membuka folder yang telah dibuat dapat menggunakan perintah cd tekweb1800016071 dan tuliskan perintah ng s
 
+
 5. Apabila sudah maka buat file html lalu masukkan ke dalam projek yang sudah dibuat tadi
